@@ -3,7 +3,7 @@ name: poser
 on:
   workflow_dispatch:
     inputs:
-      serveur: {description: "Serveur", required: true, type: choice, options: [aede-ia, citadelle-2]}
+      serveur: {description: "Serveur", required: true, type: choice, options: [aede-ia, citadelle-2, citadelle-chatgpt, citadelle-gemini]}
       empreinte: {description: "Empreinte donnée par Claude (64 caractères)", required: true}
 permissions: {contents: write, id-token: write}
 concurrency: poser
